@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Uptray — Your Mac. One glance away.</title>
-<meta name="description" content="Download Uptray for Mac. Monitor system activity, mix app audio, find recent clips and free up storage from your menu bar.">
-<meta name="robots" content="index, follow">
+<title>Uptray – Mac Menu Bar App for Per-App Volume Control</title>
+<meta name="description" content="Control each app’s volume, switch audio outputs, monitor CPU and memory, search clipboard history and free up storage from your Mac menu bar with Uptray.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://uptray.me/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Uptray">
 <meta property="og:url" content="https://uptray.me/">
-<meta property="og:title" content="Uptray — Your Mac. One glance away.">
-<meta property="og:description" content="Download Uptray for Mac. Monitor system activity, mix app audio, find recent clips and free up storage from your menu bar.">
+<meta property="og:title" content="Uptray – Mac Menu Bar App for Per-App Volume Control">
+<meta property="og:description" content="Control each app’s volume, switch audio outputs, monitor CPU and memory, search clipboard history and free up storage from your Mac menu bar with Uptray.">
 <meta property="og:image" content="https://uptray.me/light-overview.png">
+<meta property="og:image:alt" content="Uptray menu bar panel showing CPU, memory and storage use on a Mac">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Uptray — Your Mac. One glance away.">
-<meta name="twitter:description" content="Download Uptray for Mac. Monitor system activity, mix app audio, find recent clips and free up storage from your menu bar.">
+<meta name="twitter:title" content="Uptray – Mac Menu Bar App for Per-App Volume Control">
+<meta name="twitter:description" content="Control each app’s volume, switch audio outputs, monitor CPU and memory, search clipboard history and free up storage from your Mac menu bar with Uptray.">
 <meta name="twitter:image" content="https://uptray.me/light-overview.png">
 <script type="application/ld+json">
 {
@@ -27,7 +28,21 @@
   "downloadUrl": "https://github.com/MahdiHassanGo/uptray/releases/latest/download/Uptray.dmg",
   "operatingSystem": "macOS 14.2 or later (Apple silicon)",
   "applicationCategory": "UtilitiesApplication",
-  "description": "Monitor system activity, mix app audio, find recent clips and free up storage from your Mac menu bar."
+  "description": "Control each app’s volume, switch audio outputs, monitor CPU and memory, search clipboard history and free up storage from your Mac menu bar with Uptray.",
+  "applicationSubCategory": "Mac menu bar productivity utility",
+  "screenshot": [
+    "https://uptray.me/light-sound.png",
+    "https://uptray.me/light-overview.png",
+    "https://uptray.me/light-clips.png",
+    "https://uptray.me/light-clean.png"
+  ],
+  "featureList": [
+    "Per-app volume control",
+    "Audio output switching",
+    "CPU, memory and storage monitoring",
+    "Searchable clipboard history",
+    "Storage cleanup"
+  ]
 }
 </script>
 <link rel="icon" href="icon.png">
@@ -45,7 +60,7 @@
 <div class="wrap stage">
 <div class="intro">
 <h1>Your Mac.<br><em>One glance away.</em></h1>
-<p>Check system stats, adjust audio, find recent clips and free up space. All from your menu bar.</p>
+<p>Control volume for each app, check system stats and find recent clips from your Mac menu bar.</p>
 <div class="actions">
 <a class="pill" href="https://github.com/MahdiHassanGo/uptray/releases/latest/download/Uptray.dmg"><svg width="21" height="23" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M16.9 0c.2 1.7-.6 3.2-1.4 4.1-.9 1-2.4 1.8-3.8 1.7-.2-1.4.6-3 1.5-4C14.1.9 15.7.1 16.9 0ZM22 18.7c-.5 1.5-1.2 2.7-2.1 4-1.1 1.6-2.2 3.1-4 3-1.6 0-2.1-1-4.1-1s-2.7 1-4.2 1c-1.7.1-3-1.7-4.1-3.3C1 18.9-.9 12.4 1.7 8.7c1.3-1.8 3.1-2.8 5.2-2.8 1.6 0 3.2 1.1 4.3 1.1 1 0 3.1-1.3 5.1-1.2 1 0 3.5.4 5.1 2.8-4.2 2.4-4 8.3.6 10.1Z"/></svg>Download for Mac</a>
 <button id="play"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.5 17 12l-7 4.5Z" fill="currentColor"/></svg>Watch the film</button>
@@ -68,15 +83,18 @@
 </section>
 <section class="wrap features" id="features">
 <div class="showcase"><img id="preview" src="light-overview.png" alt="Uptray system overview" width="808" height="1224"></div>
-<div><h2>Inside Uptray.</h2>
+<div><h2>Mac menu bar tools.</h2>
 <div id="choices">
-<details open name="feature" data-view="overview"><summary>System activity</summary><p>See CPU, memory and storage use at a glance. Check temperature and network speeds in the same panel.</p></details>
-<details name="feature" data-view="sound"><summary>Sound controls</summary><p>Turn down music during a call without lowering the call volume. Switch between speakers and headphones in the same menu.</p></details>
-<details name="feature" data-view="clips"><summary>Clipboard history</summary><p>Press ⇧⌘V to search the text and images you copied in the last 24 hours.</p></details>
+<details open name="feature" data-view="overview"><summary>CPU and memory monitor</summary><p>See CPU, memory and storage use at a glance. Check temperature and network speeds in the same panel.</p></details>
+<details name="feature" data-view="sound"><summary>Per-app volume mixer</summary><p>Lower the volume in Music while keeping a video call at full volume. Switch audio output between your MacBook speakers, AirPods and other connected devices.</p></details>
+<details name="feature" data-view="clips"><summary>Clipboard history</summary><p>Press ⇧⌘V to search the text and images you copied in the last 24 hours. Paste a link or screenshot without switching back to the original app.</p></details>
 <details name="feature" data-view="clean"><summary>Storage cleanup</summary><p>Preview caches, old downloads and leftover files before running a deep clean in Terminal.</p></details>
 </div></div>
 </section>
 <section id="faq"><div class="questions"><h2>Common questions.</h2>
+<details><summary>Which productivity tools does Uptray include?</summary><p>Uptray combines a clipboard manager, screenshot capture, a system monitor and storage cleanup with its audio mixer. For example, you can capture part of your screen and find the image later in Clips.</p></details>
+<details><summary>How do I control the volume of individual apps on my Mac?</summary><p>Click Uptray in the menu bar and open Sound. Under App volume, move the slider for the app you want to adjust. If an app isn’t listed, start playing audio in it first.</p></details>
+<details><summary>How do I switch from AirPods to my MacBook speakers?</summary><p>Open Sound in Uptray and choose your MacBook speakers under Output devices. The checkmark shows which output is active.</p></details>
 <details><summary>Will Uptray run on my Mac?</summary><p>This download is for Macs with Apple silicon and macOS Sonoma 14.2 or later. Open the Apple menu and choose About This Mac to check your chip and macOS version.</p></details>
 <details><summary>How do I install Uptray?</summary><p>Open Uptray.dmg, drag Uptray into Applications, then open it from there. Look for the CPU and memory readings in your menu bar.</p></details>
 <details><summary>What happens when my menu bar fills up?</summary><p>Uptray can shrink from Balanced to Compact and then to a tray icon. It restores your layout when space returns. You can also set a preference for placement near the clock.</p></details>

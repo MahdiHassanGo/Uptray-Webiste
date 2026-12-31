@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.uptray.me"
+        }
+      ],
+      "destination": "https://uptray.me/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "uptray.vercel.app"
+        }
+      ],
+      "destination": "https://uptray.me/:path*",
+      "permanent": true
+    }
+  ]
+}
