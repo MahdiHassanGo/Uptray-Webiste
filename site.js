@@ -22,3 +22,7 @@ choices.forEach(choice => {
     preview.alt = 'Uptray ' + choice.querySelector('summary').textContent;
   });
 });
+
+document.querySelector('.install-note a').addEventListener('click', () => {
+  document.querySelector('#first-launch').open = true;
+});

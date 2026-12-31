@@ -36,6 +36,8 @@ small{display:block;margin-top:17px;font-size:14px;color:#425249}
 .showcase{display:grid;place-items:center;border-radius:35px;background:linear-gradient(145deg,#d9e6d8,#a1b899);padding:46px 0}
 .showcase img{width:min(75%,344px)}
 h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.055em;margin-bottom:36px}
+.install-note{margin-top:6px}
+.install-note a,#first-launch a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 details{border-bottom:1px solid var(--rule)}
 summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:580;font-size:21px;padding:21px 0;letter-spacing:-.025em;gap:16px}
 summary::-webkit-details-marker{display:none}

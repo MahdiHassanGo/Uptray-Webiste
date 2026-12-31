@@ -66,6 +66,7 @@
 <button id="play"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.5 17 12l-7 4.5Z" fill="currentColor"/></svg>Watch the film</button>
 </div>
 <small>Latest release &nbsp;·&nbsp; macOS 14.2 or later &nbsp;·&nbsp; Apple silicon</small>
+<small class="install-note">macOS may block the first launch. <a href="#first-launch">How to check the warning</a></small>
 </div>
 <div class="demo">
 <div class="menu" aria-hidden="true">
@@ -96,7 +97,14 @@
 <details><summary>How do I control the volume of individual apps on my Mac?</summary><p>Click Uptray in the menu bar and open Sound. Under App volume, move the slider for the app you want to adjust. If an app isn’t listed, start playing audio in it first.</p></details>
 <details><summary>How do I switch from AirPods to my MacBook speakers?</summary><p>Open Sound in Uptray and choose your MacBook speakers under Output devices. The checkmark shows which output is active.</p></details>
 <details><summary>Will Uptray run on my Mac?</summary><p>This download is for Macs with Apple silicon and macOS Sonoma 14.2 or later. Open the Apple menu and choose About This Mac to check your chip and macOS version.</p></details>
-<details><summary>How do I install Uptray?</summary><p>Open Uptray.dmg, drag Uptray into Applications, then open it from there. Look for the CPU and memory readings in your menu bar.</p></details>
+<details id="first-launch" open>
+<summary>How do I install Uptray if macOS shows a warning?</summary>
+<p>Open <strong>Uptray.dmg</strong>, drag Uptray into Applications, then open it from there. Uptray 6.0.2 uses an ad hoc signature and hasn’t been notarized by Apple. On first launch, macOS may say Apple can’t verify that Uptray is free of malware.</p>
+<p><strong>Stop if macOS detects malware, says Uptray will damage your Mac, or reports a damaged app.</strong> Don’t open it. <a href="#contact">Contact us</a> with the exact alert.</p>
+<p>If the alert only says Apple can’t verify the app or developer, proceed only if you downloaded Uptray from this site or the <a href="https://github.com/MahdiHassanGo/uptray/releases/latest">official release</a> and trust the app. Otherwise, leave it closed.</p>
+<p>After the blocked launch, open <strong>System Settings → Privacy &amp; Security</strong>. Scroll to Security, click <strong>Open Anyway</strong> next to Uptray and confirm when prompted. This creates an exception for Uptray.</p>
+<p><a href="https://support.apple.com/en-us/102445">Apple’s guide to macOS security alerts</a></p>
+</details>
 <details><summary>What happens when my menu bar fills up?</summary><p>Uptray can shrink from Balanced to Compact and then to a tray icon. It restores your layout when space returns. You can also set a preference for placement near the clock.</p></details>
 <details><summary>How do updates work?</summary><p>The download button always pulls the latest Uptray.dmg from GitHub Releases. Once installed, Uptray checks GitHub Releases for new versions. You can manage automatic updates in Uptray’s settings.</p></details>
 </div></section>
