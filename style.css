@@ -75,3 +75,9 @@ h1{font-size:clamp(39px,11.9vw,74px)}.features{grid-template-columns:1fr;gap:35p
 header{position:relative}nav{height:65px}.links{display:none}.brand{font-size:22px;gap:3px}.brand img{width:38px;height:38px}.small{font-size:13px;padding:8px 15px}.stage{padding-top:50px;gap:42px}.actions{flex-direction:column;gap:17px}.intro p{font-size:17px}small{font-size:12px}.menu{font-size:12px}.menu span{padding-inline:7px}.menu svg{width:17px}.menu>svg:nth-last-of-type(2){display:none}summary{font-size:18px}.contact-row{flex-direction:column;align-items:flex-start;gap:6px;font-size:17px;padding:18px 0}.contact-value{overflow-wrap:anywhere;font-size:16px}footer{font-size:14px}:root{scroll-padding-top:10px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.pill,.contact-row,.contact-value,.contact-value span{transition:none}.contact-row:hover .contact-value span{transform:none}}
+.guide-link{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.guide{display:grid;grid-template-columns:1.35fr 1fr;gap:7%;align-items:start;padding-block:72px}
+.guide h1{font-size:clamp(38px,4vw,60px);letter-spacing:-.045em}
+.guide h2{font-size:25px;letter-spacing:-.025em;margin:32px 0 10px}
+.guide p{font-size:18px;color:#36483e;line-height:1.6;margin:12px 0 24px}
+@media(max-width:860px){.guide{display:flex;flex-direction:column;gap:32px;max-width:610px;padding-block:40px}.guide .showcase{width:100%}}
